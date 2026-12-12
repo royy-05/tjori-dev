@@ -174,8 +174,13 @@ body{margin:0;background:#fff}
 .svc b{display:block;font-family:'Bodoni Moda',serif;font-weight:400;font-size:24px;margin:20px 0 6px}
 .svc span{color:var(--iv2);font-size:15px}
 /* insta */
-.ig{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
-.ig a{aspect-ratio:1/1;overflow:hidden;display:block}
+.igs{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.ig{display:flex;gap:12px;width:max-content;animation:tjIg 55s linear infinite}
+.igs:hover .ig{animation-play-state:paused}
+@keyframes tjIg{to{transform:translateX(calc(-50% - 6px))}}
+.ig a{flex:0 0 280px}
+@media (prefers-reduced-motion:reduce){.ig{animation:none}.igs{overflow-x:auto}}
+.ig a{aspect-ratio:4/5;overflow:hidden;display:block}
 .ig img{object-position:50% 20%;transition:transform .9s cubic-bezier(.16,1,.3,1)}
 .ig a:hover img{transform:scale(1.05)}
 .soc{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
@@ -392,7 +397,7 @@ body{margin:0;background:#fff}
 .svc div:nth-child(2){border-right:0}
 .svc div:nth-child(-n+2){border-bottom:1px solid var(--line)}
 .svc b{font-size:20px}
-.ig{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.ig{gap:8px;animation-duration:40s}.ig a{flex-basis:46vw}@keyframes tjIg{to{transform:translateX(calc(-50% - 4px))}}
 .faq{grid-template-columns:1fr;gap:32px}
 .faq summary{font-size:21px}
 .ft{padding:72px 0 170px}
@@ -642,8 +647,7 @@ body{margin:0;background:#fff}
 
 <section class="sec mid bgi bg-jade"><div class="wrap">
 <div class="sec-head"><h2 class="d h2">@tjori<em>treasures</em></h2><a href="https://www.instagram.com/tjoritreasures" class="more">Follow on Instagram <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M14 7l5 5-5 5"/></svg></a></div>
-<div class="ig"><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-red-set.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-purple-coord.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/j-pearl-choker.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-magenta-chanderi.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-black-saree.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-green-coord.jpg" alt=""></a></div>
-<div class="soc"><a href="https://www.instagram.com/tjoritreasures">Instagram</a><a href="https://www.facebook.com/tjori.designs">Facebook</a><a href="https://www.youtube.com/Tjori">YouTube</a><a href="https://in.pinterest.com/tjoritreasures">Pinterest</a></div>
+<div class="igs"><div class="ig"><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-red-set.jpg" alt="TJORI on Instagram"></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-purple-coord.jpg" alt="TJORI on Instagram"></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/j-pearl-choker.jpg" alt="TJORI on Instagram"></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-magenta-chanderi.jpg" alt="TJORI on Instagram"></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-black-saree.jpg" alt="TJORI on Instagram"></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-green-coord.jpg" alt="TJORI on Instagram"></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-purple-set.jpg" alt="TJORI on Instagram"></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-yellow-saree.jpg" alt="TJORI on Instagram"></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/j-emerald-necklace.jpg" alt="TJORI on Instagram"></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/k-ajrakh-girl.jpg" alt="TJORI on Instagram"></a><a href="https://www.instagram.com/tjoritreasures" aria-hidden="true" tabindex="-1"><img loading="lazy" src="assets/p-red-set.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures" aria-hidden="true" tabindex="-1"><img loading="lazy" src="assets/p-purple-coord.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures" aria-hidden="true" tabindex="-1"><img loading="lazy" src="assets/j-pearl-choker.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures" aria-hidden="true" tabindex="-1"><img loading="lazy" src="assets/p-magenta-chanderi.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures" aria-hidden="true" tabindex="-1"><img loading="lazy" src="assets/p-black-saree.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures" aria-hidden="true" tabindex="-1"><img loading="lazy" src="assets/p-green-coord.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures" aria-hidden="true" tabindex="-1"><img loading="lazy" src="assets/p-purple-set.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures" aria-hidden="true" tabindex="-1"><img loading="lazy" src="assets/p-yellow-saree.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures" aria-hidden="true" tabindex="-1"><img loading="lazy" src="assets/j-emerald-necklace.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures" aria-hidden="true" tabindex="-1"><img loading="lazy" src="assets/k-ajrakh-girl.jpg" alt=""></a></div></div>
 </div></section>
 
 <section class="sec ox bgi bg-ox"><div class="wrap faq">

@@ -191,7 +191,7 @@ body{margin:0;background:#fff}
 .faq details[open] summary .ic{transform:rotate(45deg)}
 .faq details p{margin:14px 0 0;color:var(--iv2);max-width:60ch}
 /* footer */
-.ft{background:#fff;padding:104px 0 40px;border-top:1px solid var(--line)}
+.ft{padding:104px 0 420px}
 .news{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:end;padding-bottom:72px;border-bottom:1px solid var(--line)}
 .news h2{font-size:clamp(40px,3.8vw,56px);margin:0}
 .news form{display:flex;flex-wrap:wrap;gap:12px}
@@ -212,7 +212,7 @@ body{margin:0;background:#fff}
 
 .bgi{position:relative;isolation:isolate}
 .bgi{background-color:transparent;background-image:var(--bgi);background-size:cover;background-position:center;background-repeat:no-repeat}
-.bg-jade{--bgi:url(assets/bg-jade.jpg);--bgc:url(assets/bg-jade-c.jpg)}.bg-ox{--bgi:url(assets/bg-ox.jpg);--bgc:url(assets/bg-ox-c.jpg)}.bg-mid{--bgi:url(assets/bg-mid.jpg);--bgc:url(assets/bg-mid-c.jpg)}
+.bg-jade{background-image:linear-gradient(100deg,rgba(9,28,23,.72) 0%,rgba(9,28,23,.35) 45%,rgba(9,28,23,.55) 100%),url(assets/bg2-sozni.jpg);background-size:cover;background-position:center}.bg-ox{background-image:url(assets/bg2-pashmina.jpg),url(assets/bg2-pashmina-top.jpg);background-size:100% auto,cover;background-position:center bottom,center top;background-repeat:no-repeat}.bg-ox.sec{padding-bottom:300px}.bg-mid{--bgi:url(assets/bg2-ajrakh.jpg)}.bg-night{background-image:url(assets/bg2-night.jpg),url(assets/bg2-night-top.jpg);background-size:100% auto,cover;background-position:center bottom,center top;background-repeat:no-repeat}
 .bgi .wrap{padding-left:120px;padding-right:120px}
 .bgi.sec{padding:150px 0}
 /* hero (full-bleed) */
@@ -250,6 +250,7 @@ body{margin:0;background:#fff}
 @media (max-width:760px){
 .bgi .wrap{padding-left:40px;padding-right:40px}
 .bgi.sec{padding:96px 0}
+.bg-ox.sec{padding-bottom:120px}
 .hb-bg{grid-template-columns:1fr}.hb-bg img:nth-child(n+2){display:none}
 .wrap.hb-in{padding-top:44px}
 .hb-pill{font-size:11px;letter-spacing:.14em;padding:8px 16px}
@@ -325,7 +326,7 @@ body{margin:0;background:#fff}
 .ig{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
 .faq{grid-template-columns:1fr;gap:32px}
 .faq summary{font-size:21px}
-.ft{padding:72px 0 32px}
+.ft{padding:72px 0 170px}
 .news{grid-template-columns:1fr;gap:32px;padding-bottom:48px}
 .cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px;padding:48px 0}
 .cols>div:first-child{grid-column:1/3}
@@ -532,7 +533,7 @@ body{margin:0;background:#fff}
 </div>
 </div></section>
 
-<footer class="ft"><div class="wrap">
+<footer class="ft dk bgi bg-night"><div class="wrap">
 <div class="news"><div><h2 class="d">Letters from <em>TJORI</em></h2><p class="lede" style="margin-top:14px">New launches, craft stories and offers, a few times a month.</p></div>
 <form onsubmit="return false"><label for="tjm">Email address</label><input id="tjm" type="email" placeholder="you@example.com" autocomplete="email"><button type="submit" class="btn">Subscribe</button></form></div>
 <div class="cols">

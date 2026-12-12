@@ -251,6 +251,24 @@ body{margin:0;background:#fff}
 .mc-btn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:12px;border:1.5px solid #1C1712;padding:19px 16px;font-size:14px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;transition:background .2s,color .2s}
 .mc-btn:hover{background:#1C1712;color:#fff}
 .mc-all{text-align:center;margin:80px 0 0}
+
+.jr-ex{margin:12px 0 0;color:var(--iv2);font-size:16px;line-height:1.6;max-width:60ch}
+.jr-item .jr-ex{font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.jr-more{margin-top:20px}
+/* SEO text */
+.seo-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:64px;align-items:start}
+.seo-h{font-size:clamp(32px,3vw,44px);margin:0}
+.seo-h em{color:#7A2232}
+.seo-body p{margin:0 0 18px;font-size:17px;line-height:1.75;color:var(--iv2);max-width:72ch}
+.seo-body a{color:var(--iv);font-weight:600;border-bottom:1px solid var(--line)}
+.seo-body a:hover{color:#7A2232;border-color:#7A2232}
+.seo-body h3{font-family:'Bodoni Moda',serif;font-weight:400;font-size:26px;margin:28px 0 14px;color:var(--iv)}
+.seo-more summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;border:1.5px solid #1C1712;padding:14px 28px;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-top:6px;transition:background .2s,color .2s}
+.seo-more summary::-webkit-details-marker{display:none}
+.seo-more summary:hover{background:#1C1712;color:#fff}
+.seo-more .rl{display:none}.seo-more[open] .rm{display:none}.seo-more[open] .rl{display:inline}
+.seo-more summary .ic{transition:transform .3s}.seo-more[open] summary .ic{transform:rotate(45deg)}
+.seo-more[open] summary{margin-bottom:8px}
 /* hero (full-bleed) */
 .hb{position:relative;overflow:hidden;color:#fff;background:var(--mid2)}
 .hb-bg{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -284,6 +302,10 @@ body{margin:0;background:#fff}
 .car-nav button{width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);background:transparent;color:var(--gilt);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s,color .2s}
 .car-nav button:hover{background:var(--gold);color:var(--mid2)}
 @media (max-width:760px){
+.seo-in{grid-template-columns:1fr;gap:24px}
+.seo-body p{font-size:15px}
+.jr-ex{font-size:14px}
+
 .mto-head{margin-bottom:40px}
 .pills{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px;padding:0 20px 4px;scrollbar-width:none}
 .pill{white-space:nowrap;font-size:14px;padding:10px 18px}
@@ -601,12 +623,12 @@ body{margin:0;background:#fff}
 </div></section>
 
 <section class="sec ox bgi bg-mid"><div class="wrap">
-<div class="sec-head"><h2 class="d h2">The TJORI <em>journal</em></h2><a href="#" class="more">Visit the journal <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M14 7l5 5-5 5"/></svg></a></div>
+<div class="sec-head"><h2 class="d h2">The Fashion <em>Chronicle</em></h2><a href="#" class="more">Visit the journal <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M14 7l5 5-5 5"/></svg></a></div>
 <div class="jr">
-<a href="#" class="jr-feat"><span class="im frame" style="display:block"><img loading="lazy" src="assets/p-brown-phiran.jpg" alt="Woman in a brown embroidered phiran"></span><span class="jr-tag">Craft guide</span><h3>Kashmiri Phiran Guide 2026: Aari Vs Cashmilon, How To Wear One, And What Free Size Means</h3></a>
+<a href="#" class="jr-feat"><span class="im frame" style="display:block"><img loading="lazy" src="assets/p-brown-phiran.jpg" alt="Woman in a brown embroidered phiran"></span><span class="jr-tag">By TJORI &#183; October 25, 2026</span><h3>Kashmiri Phiran Guide 2026: Aari Vs Cashmilon, How To Wear One, And What Free Size Means</h3><p class="jr-ex">The phiran is Kashmir&#8217;s winter answer and it is now the most searched winter ethnic garment in north India. Here is what the two main types are, how warm each one is, how&#8230;</p><span class="more jr-more">Read the guide <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M14 7l5 5-5 5"/></svg></span></a>
 <div>
-<a href="#" class="jr-item"><span class="im"><img loading="lazy" src="assets/p-red-set.jpg" alt="Red kurta set"></span><span><span class="jr-tag">Style notes</span><h3>Which Kurta Colour Suits You: A Practical Guide By Skin Tone, Occasion And Bottom</h3></span></a>
-<a href="#" class="jr-item"><span class="im"><img loading="lazy" src="assets/k-ajrakh-jacket.jpg" alt="Kids Ajrakh printed jacket"></span><span><span class="jr-tag">Craft stories</span><h3>Read the craft stories behind our prints and embroidery</h3></span></a>
+<a href="#" class="jr-item"><span class="im"><img loading="lazy" src="assets/p-burgundy-set.jpg" alt="Burgundy kurta with wide-leg pants"></span><span><span class="jr-tag">By TJORI &#183; October 25, 2026</span><h3>How To Style A Kurta: 7 Bottoms That Work, From Palazzos To Jeans</h3><p class="jr-ex">The same kurta looks like seven different outfits depending on what you wear under it. Here is the honest guide to palazzos, straight pants, churidars, dhoti pants, skirts, culottes and jeans&#8230;</p></span></a>
+<a href="#" class="jr-item"><span class="im"><img loading="lazy" src="assets/p-red-set.jpg" alt="Red embroidered kurta set"></span><span><span class="jr-tag">Style notes</span><h3>Which Kurta Colour Suits You: A Practical Guide By Skin Tone, Occasion And Bottom</h3></span></a>
 </div>
 </div>
 </div></section>
@@ -631,6 +653,21 @@ body{margin:0;background:#fff}
 <details><summary>How do I choose my size? <svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Most styles come in XS to XXXL and phirans are free size. Every product page has a size chart.</p></details>
 <details><summary>Can I exchange or return? <svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>See our returns policy for what can be exchanged or returned and how to raise a request.</p></details>
 <details><summary>Is shipping free? <svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Yes, on orders above &#8377;1,999.</p></details>
+</div>
+</div></section>
+
+<section class="sec seo"><div class="wrap">
+<div class="seo-in">
+<h2 class="d seo-h">Shop TJORI&#8217;s handcrafted <em>Indian ethnic wear</em> online</h2>
+<div class="seo-body">
+<p>TJORI is a handcrafted Indian fashion and lifestyle brand offering ethnic wear, <a href="#">footwear</a>, accessories, and home decor inspired by traditional crafts. Buy kurtas online, along with <a href="#">sarees</a>, dresses, and more, designed for modern Indian living. Each of our categories reflects India&#8217;s rich artisanal heritage, while catering to modern lifestyles, making us a trusted destination for handcrafted ethnic wear, footwear, and lifestyle products online.</p>
+<p>We promote sustainable fashion through handcrafted processes and traditional techniques that support artisan communities.</p>
+<details class="seo-more">
+<summary><span class="rm">Read more</span><span class="rl">Read less</span> <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+<h3>Women&#8217;s wear: from everyday elegance to occasion-specific dressing</h3>
+<p>Shop women&#8217;s ethnic wear online at TJORI, featuring handcrafted kurtas, sarees, <a href="#">dresses</a>, co-ord sets, and kaftans designed for everyday wear and special occasions. Our women&#8217;s wear range also features tailored tops and shirts, statement jackets and coats, classic blouses, capes and overlays, comfortable <a href="#">bottoms</a>, and handcrafted dupattas and shawls, designed for traditional wear, casual &amp; workwear, and modern Indian styling.</p>
+</details>
+</div>
 </div>
 </div></section>
 

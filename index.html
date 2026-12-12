@@ -211,8 +211,9 @@ body{margin:0;background:#fff}
 
 
 .bgi{position:relative;isolation:isolate}
+.bgi:before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(0,0,0,.45);pointer-events:none}
 .bgi{background-color:transparent;background-image:var(--bgi);background-size:cover;background-position:center;background-repeat:no-repeat}
-.bg-jade{background-image:linear-gradient(100deg,rgba(9,28,23,.72) 0%,rgba(9,28,23,.35) 45%,rgba(9,28,23,.55) 100%),url(assets/bg2-sozni.jpg);background-size:cover;background-position:center}.bg-ox{background-image:url(assets/bg2-pashmina.jpg),url(assets/bg2-pashmina-top.jpg);background-size:100% auto,cover;background-position:center bottom,center top;background-repeat:no-repeat}.bg-ox.sec{padding-bottom:300px}.bg-mid{--bgi:url(assets/bg2-ajrakh.jpg)}.bg-night{background-image:url(assets/bg2-night.jpg),url(assets/bg2-night-top.jpg);background-size:100% auto,cover;background-position:center bottom,center top;background-repeat:no-repeat}
+.bg-jade{background-image:url(assets/bg2-sozni.jpg);background-size:cover;background-position:center}.bg-ox{background-image:url(assets/bg2-pashmina.jpg),url(assets/bg2-pashmina-top.jpg);background-size:100% auto,cover;background-position:center bottom,center top;background-repeat:no-repeat}.bg-ox.sec{padding-bottom:300px}.bg-mid{--bgi:url(assets/bg2-ajrakh.jpg)}.bg-night{background-image:url(assets/bg2-night.jpg),url(assets/bg2-night-top.jpg);background-size:100% auto,cover;background-position:center bottom,center top;background-repeat:no-repeat}
 .bgi .wrap{padding-left:120px;padding-right:120px}
 .bgi.sec{padding:150px 0}
 /* hero (full-bleed) */
@@ -331,6 +332,14 @@ body{margin:0;background:#fff}
 .cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px;padding:48px 0}
 .cols>div:first-child{grid-column:1/3}
 }
+
+.hb-vid{display:block}.hb-vid video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hb-strip{overflow:hidden;padding:44px 0 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.hb-track{display:flex;gap:16px;width:max-content;animation:tjMarquee 48s linear infinite}
+.hb-strip:hover .hb-track,.hb-strip:focus-within .hb-track{animation-play-state:paused}
+@keyframes tjMarquee{to{transform:translateX(calc(-50% - 8px))}}
+@media (max-width:760px){.hb-strip{padding:32px 0 0}.hb-track{animation-duration:36s}}
+@media (prefers-reduced-motion:reduce){.hb-track{animation:none}.hb-strip{overflow-x:auto;-webkit-mask-image:none;mask-image:none}}
 </style>
 </head>
 <body>
@@ -343,7 +352,7 @@ body{margin:0;background:#fff}
 </div></header>
 
 <section class="hb">
-<div class="hb-bg"><img loading="lazy" src="assets/p-burgundy-set.jpg" alt=""><img loading="lazy" src="assets/p-magenta-chanderi.jpg" alt=""><img loading="lazy" src="assets/p-ivory-phiran.jpg" alt=""></div>
+<div class="hb-bg hb-vid"><video autoplay muted loop playsinline preload="auto" poster="assets/p-burgundy-set.jpg" aria-hidden="true" tabindex="-1"><source src="https://cdn.shopify.com/videos/c/vp/62f41c8792064f61840a071d1cf3529a/62f41c8792064f61840a071d1cf3529a.HD-720p-1.6Mbps-9569993.mp4" type="video/mp4"></video></div>
 <div class="hb-shade"></div>
 <div class="wrap hb-in">
 <span class="hb-pill">Modern Indian clothing &#183; Made in India</span>
@@ -353,7 +362,7 @@ body{margin:0;background:#fff}
 <a href="#" class="hb-mto"><span class="hb-mto-t">Made to order <svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M14 7l5 5-5 5"/></svg></span><span class="hb-mto-s">Cut in India after you order, dispatched within 30 days</span></a>
 </div>
 </div>
-<div class="hb-strip">
+<div class="hb-strip" aria-label="This season's pieces"><div class="hb-track">
 
 <a href="#" class="hb-card"><span class="hb-ci"><img loading="lazy" src="assets/p-burgundy-set.jpg" alt="Burgundy Kashmiri Kurta Set"></span><span class="hb-cn">Burgundy Kashmiri Kurta Set</span><span class="hb-cp price">₹3,499</span></a>
 
@@ -371,7 +380,25 @@ body{margin:0;background:#fff}
 
 <a href="#" class="hb-card"><span class="hb-ci"><img loading="lazy" src="assets/p-burgundy-pants.jpg" alt="Burgundy Wide-Leg Pants"></span><span class="hb-cn">Burgundy Wide-Leg Pants</span><span class="hb-cp price">₹1,399</span></a>
 
-</div>
+
+
+<a href="#" class="hb-card" aria-hidden="true" tabindex="-1"><span class="hb-ci"><img loading="lazy" src="assets/p-burgundy-set.jpg" alt="Burgundy Kashmiri Kurta Set"></span><span class="hb-cn">Burgundy Kashmiri Kurta Set</span><span class="hb-cp price">₹3,499</span></a>
+
+<a href="#" class="hb-card" aria-hidden="true" tabindex="-1"><span class="hb-ci"><img loading="lazy" src="assets/p-purple-set.jpg" alt="Purple Embroidered Kurta Set"></span><span class="hb-cn">Purple Embroidered Kurta Set</span><span class="hb-cp price">₹5,499</span></a>
+
+<a href="#" class="hb-card" aria-hidden="true" tabindex="-1"><span class="hb-ci"><img loading="lazy" src="assets/p-plum-set.jpg" alt="Royal Plum Kurta Set"></span><span class="hb-cn">Royal Plum Kurta Set</span><span class="hb-cp price">₹3,499</span></a>
+
+<a href="#" class="hb-card" aria-hidden="true" tabindex="-1"><span class="hb-ci"><img loading="lazy" src="assets/p-black-set.jpg" alt="Midnight Black Kurta Set"></span><span class="hb-cn">Midnight Black Kurta Set</span><span class="hb-cp price">₹3,499</span></a>
+
+<a href="#" class="hb-card" aria-hidden="true" tabindex="-1"><span class="hb-ci"><img loading="lazy" src="assets/p-red-set.jpg" alt="Crimson Red Kurta Set"></span><span class="hb-cn">Crimson Red Kurta Set</span><span class="hb-cp price">₹5,499</span></a>
+
+<a href="#" class="hb-card" aria-hidden="true" tabindex="-1"><span class="hb-ci"><img loading="lazy" src="assets/p-burgundy-kurta.jpg" alt="Burgundy Embroidered Kurta"></span><span class="hb-cn">Burgundy Embroidered Kurta</span><span class="hb-cp price">₹2,499</span></a>
+
+<a href="#" class="hb-card" aria-hidden="true" tabindex="-1"><span class="hb-ci"><img loading="lazy" src="assets/p-purple-pants.jpg" alt="Royal Purple Wide-Leg Pants"></span><span class="hb-cn">Royal Purple Wide-Leg Pants</span><span class="hb-cp price">₹2,599</span></a>
+
+<a href="#" class="hb-card" aria-hidden="true" tabindex="-1"><span class="hb-ci"><img loading="lazy" src="assets/p-burgundy-pants.jpg" alt="Burgundy Wide-Leg Pants"></span><span class="hb-cn">Burgundy Wide-Leg Pants</span><span class="hb-cp price">₹1,399</span></a>
+
+</div></div>
 </section>
 
 <section class="sec ox bgi bg-ox"><div class="wrap">
@@ -499,7 +526,7 @@ body{margin:0;background:#fff}
 </div>
 </div></section>
 
-<section class="sec ox"><div class="wrap">
+<section class="sec ox bgi bg-mid"><div class="wrap">
 <div class="sec-head"><h2 class="d h2">The TJORI <em>journal</em></h2><a href="#" class="more">Visit the journal <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M14 7l5 5-5 5"/></svg></a></div>
 <div class="jr">
 <a href="#" class="jr-feat"><span class="im frame" style="display:block"><img loading="lazy" src="assets/p-brown-phiran.jpg" alt="Woman in a brown embroidered phiran"></span><span class="jr-tag">Craft guide</span><h3>Kashmiri Phiran Guide 2026: Aari Vs Cashmilon, How To Wear One, And What Free Size Means</h3></a>
@@ -517,7 +544,7 @@ body{margin:0;background:#fff}
 <div><svg class="ic" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 4.5L6 18"/><path d="M17 4.2a1.6 1.6 0 1 1 2.8 2.8"/><path d="M4 20c2-1 3-3 6-3s4.5 2 7 1"/></svg><b>Indian crafts</b><span>Embroidery, weaves and block prints</span></div>
 </div></div></section>
 
-<section class="sec mid"><div class="wrap">
+<section class="sec mid bgi bg-jade"><div class="wrap">
 <div class="sec-head"><h2 class="d h2">@tjori<em>treasures</em></h2><a href="https://www.instagram.com/tjoritreasures" class="more">Follow on Instagram <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M14 7l5 5-5 5"/></svg></a></div>
 <div class="ig"><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-red-set.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-purple-coord.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/j-pearl-choker.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-magenta-chanderi.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-black-saree.jpg" alt=""></a><a href="https://www.instagram.com/tjoritreasures"><img loading="lazy" src="assets/p-green-coord.jpg" alt=""></a></div>
 <div class="soc"><a href="https://www.instagram.com/tjoritreasures">Instagram</a><a href="https://www.facebook.com/tjori.designs">Facebook</a><a href="https://www.youtube.com/Tjori">YouTube</a><a href="https://in.pinterest.com/tjoritreasures">Pinterest</a></div>
@@ -546,5 +573,6 @@ body{margin:0;background:#fff}
 <div class="legal"><span>&#169; AM Webshop India Pvt Ltd. All rights reserved.</span><span class="pay"><span>VISA</span><span>Mastercard</span><span>Amex</span><span>PayPal</span></span><span>India &#183; INR &#8377;</span></div>
 </div></footer>
 </div>
+<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll("video").forEach(function(v){v.removeAttribute("autoplay");v.pause()})}</script>
 </body>
 </html>

@@ -231,11 +231,11 @@ body{margin:0;background:#fff}
 .pill sup{font-size:11px;margin-left:4px;color:#7A2232}
 .pill:hover{border-color:#1C1712}
 .pill.on{background:#1C1712;border-color:#1C1712;color:#fff}.pill.on sup{color:#E9D9B8}
-.mscroll{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
-.mgrid{--g:40px;display:flex;gap:var(--g);width:max-content;animation:tjMarq 70s linear infinite}
-.mscroll:hover .mgrid,.mscroll:focus-within .mgrid{animation-play-state:paused}
-@keyframes tjMarq{to{transform:translateX(calc(-50% - var(--g) / 2))}}
-.mc{flex:0 0 380px}
+.mscroll{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.mscroll::-webkit-scrollbar{display:none}
+.mgrid{display:flex;gap:40px;width:max-content}
+.mc{flex:0 0 calc((min(100vw, 1440px) * .9 - 80px - 80px) / 3.15);scroll-snap-align:start}
+.mc-bar{margin-top:56px}
 .mc{display:flex;flex-direction:column}
 .mc[hidden]{display:none}
 .mc-img{display:block;aspect-ratio:4/5;overflow:hidden;background:#F3EEE6}
@@ -251,7 +251,6 @@ body{margin:0;background:#fff}
 .mc-btn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:12px;border:1.5px solid #1C1712;padding:19px 16px;font-size:14px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;transition:background .2s,color .2s}
 .mc-btn:hover{background:#1C1712;color:#fff}
 .mc-all{text-align:center;margin:80px 0 0}
-@media (prefers-reduced-motion:reduce){.mgrid{animation:none}.mscroll{overflow-x:auto;-webkit-mask-image:none;mask-image:none}}
 /* hero (full-bleed) */
 .hb{position:relative;overflow:hidden;color:#fff;background:var(--mid2)}
 .hb-bg{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -288,13 +287,13 @@ body{margin:0;background:#fff}
 .mto-head{margin-bottom:40px}
 .pills{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px;padding:0 20px 4px;scrollbar-width:none}
 .pill{white-space:nowrap;font-size:14px;padding:10px 18px}
-.mgrid{--g:14px;animation-duration:50s}.mc{flex-basis:62vw}
+.mgrid{gap:14px}.mc{flex-basis:66vw}
 .mc-n{font-size:13px;letter-spacing:.08em;margin:16px 0 6px}
 .mc-d{font-size:13px}
 .mc-row{margin:10px 0 16px;gap:2px 8px}.mc-row strong{font-size:17px}.mc-row s{font-size:13px}.mc-row span{font-size:12px;flex-basis:100%}
 .mc-btn{padding:12px 6px;font-size:11px;letter-spacing:.12em;gap:6px}
 .mc-btn .ic{width:15px;height:15px}
-.mc-all{margin-top:48px}
+.mc-bar{margin-top:36px}
 
 
 .bgi.sec{padding:96px 0}
@@ -458,7 +457,7 @@ body{margin:0;background:#fff}
 <button type="button" class="pill" data-f="pants" aria-pressed="false">Pants <sup>2</sup></button>
 </div>
 </div>
-<div class="mscroll"><div class="mgrid">
+<div class="mscroll" id="tjpieces"><div class="mgrid">
 
 <article class="mc" data-cat="sets">
 <a href="#" class="mc-img"><img loading="lazy" src="assets/p-burgundy-set.jpg" alt="Burgundy Kashmiri Kurta Set"></a>
@@ -524,74 +523,8 @@ body{margin:0;background:#fff}
 <a href="#" class="mc-btn"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg> Add to cart</a>
 </article>
 
-
-
-<article class="mc" aria-hidden="true" data-cat="sets">
-<a href="#" tabindex="-1" class="mc-img"><img loading="lazy" src="assets/p-burgundy-set.jpg" alt="Burgundy Kashmiri Kurta Set"></a>
-<h3 class="mc-n"><a href="#" tabindex="-1">Burgundy Kashmiri Kurta Set</a></h3>
-<p class="mc-d">Kashmiri embroidered yoke, wide-leg pants</p>
-<div class="mc-row price"><strong>₹3,499</strong><s>₹5,999</s><span>XS to XXXL &#183; Made to order</span></div>
-<a href="#" tabindex="-1" class="mc-btn"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg> Add to cart</a>
-</article>
-
-<article class="mc" aria-hidden="true" data-cat="sets">
-<a href="#" tabindex="-1" class="mc-img"><img loading="lazy" src="assets/p-purple-set.jpg" alt="Purple Embroidered Kurta Set"></a>
-<h3 class="mc-n"><a href="#" tabindex="-1">Purple Embroidered Kurta Set</a></h3>
-<p class="mc-d">Paisley cuffs and hem on cashmilon</p>
-<div class="mc-row price"><strong>₹5,499</strong><s>₹9,499</s><span>XS to XXXL &#183; Made to order</span></div>
-<a href="#" tabindex="-1" class="mc-btn"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg> Add to cart</a>
-</article>
-
-<article class="mc" aria-hidden="true" data-cat="sets">
-<a href="#" tabindex="-1" class="mc-img"><img loading="lazy" src="assets/p-plum-set.jpg" alt="Royal Plum Kurta Set"></a>
-<h3 class="mc-n"><a href="#" tabindex="-1">Royal Plum Kurta Set</a></h3>
-<p class="mc-d">Embroidered V-neck, wide-leg pants</p>
-<div class="mc-row price"><strong>₹3,499</strong><s>₹5,999</s><span>XS to XXXL &#183; Made to order</span></div>
-<a href="#" tabindex="-1" class="mc-btn"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg> Add to cart</a>
-</article>
-
-<article class="mc" aria-hidden="true" data-cat="sets">
-<a href="#" tabindex="-1" class="mc-img"><img loading="lazy" src="assets/p-black-set.jpg" alt="Midnight Black Kurta Set"></a>
-<h3 class="mc-n"><a href="#" tabindex="-1">Midnight Black Kurta Set</a></h3>
-<p class="mc-d">Multicolour embroidered neckline</p>
-<div class="mc-row price"><strong>₹3,499</strong><s>₹5,999</s><span>XS to XXXL &#183; Made to order</span></div>
-<a href="#" tabindex="-1" class="mc-btn"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg> Add to cart</a>
-</article>
-
-<article class="mc" aria-hidden="true" data-cat="sets">
-<a href="#" tabindex="-1" class="mc-img"><img loading="lazy" src="assets/p-red-set.jpg" alt="Crimson Red Kurta Set"></a>
-<h3 class="mc-n"><a href="#" tabindex="-1">Crimson Red Kurta Set</a></h3>
-<p class="mc-d">Embroidered cuffs and hem, festive red</p>
-<div class="mc-row price"><strong>₹5,499</strong><s>₹9,499</s><span>XS to XXXL &#183; Made to order</span></div>
-<a href="#" tabindex="-1" class="mc-btn"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg> Add to cart</a>
-</article>
-
-<article class="mc" aria-hidden="true" data-cat="kurta">
-<a href="#" tabindex="-1" class="mc-img"><img loading="lazy" src="assets/p-burgundy-kurta.jpg" alt="Burgundy Embroidered Kurta"></a>
-<h3 class="mc-n"><a href="#" tabindex="-1">Burgundy Embroidered Kurta</a></h3>
-<p class="mc-d">Kashmiri embroidered yoke, kurta only</p>
-<div class="mc-row price"><strong>₹2,499</strong><s>₹4,399</s><span>XS to XXXL &#183; Made to order</span></div>
-<a href="#" tabindex="-1" class="mc-btn"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg> Add to cart</a>
-</article>
-
-<article class="mc" aria-hidden="true" data-cat="pants">
-<a href="#" tabindex="-1" class="mc-img"><img loading="lazy" src="assets/p-purple-pants.jpg" alt="Royal Purple Wide-Leg Pants"></a>
-<h3 class="mc-n"><a href="#" tabindex="-1">Royal Purple Wide-Leg Pants</a></h3>
-<p class="mc-d">Kashmiri embroidered hem</p>
-<div class="mc-row price"><strong>₹2,599</strong><s>₹4,499</s><span>XS to XXXL &#183; Made to order</span></div>
-<a href="#" tabindex="-1" class="mc-btn"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg> Add to cart</a>
-</article>
-
-<article class="mc" aria-hidden="true" data-cat="pants">
-<a href="#" tabindex="-1" class="mc-img"><img loading="lazy" src="assets/p-burgundy-pants.jpg" alt="Burgundy Wide-Leg Pants"></a>
-<h3 class="mc-n"><a href="#" tabindex="-1">Burgundy Wide-Leg Pants</a></h3>
-<p class="mc-d">Cashmilon, relaxed fit</p>
-<div class="mc-row price"><strong>₹1,399</strong><s>₹2,399</s><span>XS to XXXL &#183; Made to order</span></div>
-<a href="#" tabindex="-1" class="mc-btn"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg> Add to cart</a>
-</article>
-
 </div></div>
-<p class="mc-all"><a href="#" class="more">See all made-to-order pieces <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M14 7l5 5-5 5"/></svg></a></p>
+<div class="car-bar mc-bar"><a href="#" class="more">See all made-to-order pieces <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M14 7l5 5-5 5"/></svg></a><div class="car-nav"><button type="button" class="mc-prev" aria-label="Previous pieces" onclick="var e=document.getElementById('tjpieces');e.scrollBy({left:-e.clientWidth*0.8,behavior:'smooth'})"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H5M10 7l-5 5 5 5"/></svg></button><button type="button" class="mc-next" aria-label="Next pieces" onclick="var e=document.getElementById('tjpieces');e.scrollBy({left:e.clientWidth*0.8,behavior:'smooth'})"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M14 7l5 5-5 5"/></svg></button></div></div>
 </div></section>
 
 <section class="sec ox bgi bg-ox"><div class="wrap">
